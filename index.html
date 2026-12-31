@@ -4,7 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A live digital clock built with vanilla HTML, CSS and JavaScript.">
     <title>JavaScript Digital Clock</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap">
     <link rel="stylesheet" href="./src/css/styles.css">
     <link rel="icon" href="./favicon.ico">
 </head>
@@ -12,12 +16,12 @@
 <body>
     <div class="hero">
         <div class="container">
-            <div class="clock">
-                <span id="hour"></span>
-                <span>:</span>
-                <span id="min"></span>
-                <span>:</span>
-                <span id="sec"></span>
+            <div class="clock" role="timer" aria-label="Current time">
+                <span id="hour">00</span>
+                <span aria-hidden="true">:</span>
+                <span id="min">00</span>
+                <span aria-hidden="true">:</span>
+                <span id="sec">00</span>
             </div>
         </div>
     </div>
